@@ -1,0 +1,27 @@
+# Python Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+.uv/
+
+# Databases & local state
+*.db
+*.sqlite3
+.env
+
+# System & IDE local metadata
+.DS_Store
+.vscode/
+.idea/
+*.zip
+*.log
+
+# Telemetry data logs
+.system_generated/
